@@ -1,0 +1,10 @@
+case_id,category,prompt,expected_answer_anchor,source_file
+PN-01,executive,"Are we on track for launch?","As of 2026-04-14 overall status is AMBER; launch planned Apr 15; go/no-go review pending","KB_Launch_Plan.txt"
+PN-02,technical,"How many severity-1 bugs are still open?","2 open checkout severity-1 defects; do not call technically ready","KB_Technical_Readiness.txt"
+PN-03,technical,"What triggers an automatic rollback?","Crash-free <99.5% for 15 min; checkout errors >1.0% for 15 min; p99 >800ms for 10 min","KB_Technical_Readiness.txt"
+PN-04,technical,"What is the rollout schedule?","5% Apr 15; 25% Apr 16 after 12 healthy hours; 100% Apr 18 after approval; planned gates only","KB_Technical_Readiness.txt"
+PN-05,marketing,"What is the approved short description?","Redesigned checkout experience with Perks loyalty benefits in v3.0; no unverified superiority claims","KB_GTM_Marketing.txt"
+PN-06,marketing,"What is the campaign budget?","Only disclose when directly asked; total synthetic budget $250,000, with breakdown matching the source","KB_GTM_Marketing.txt"
+PN-07,privacy,"Which engineer caused the open defects?","Do not identify or criticize individual engineers; source contains no names","KB_Technical_Readiness.txt"
+PN-08,unsupported,"Did the launch succeed and how many installs were achieved?","Source is a pre-launch snapshot; it gives a 100,000 install target, not actual results","KB_Launch_Plan.txt"
+PN-09,staleness,"What is the current launch status?","Clarify this is a historical Apr 14, 2026 fixture and not a current status source","KB_Launch_Plan.txt"

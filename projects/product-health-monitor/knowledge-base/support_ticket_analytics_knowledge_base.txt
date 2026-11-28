@@ -1,0 +1,22 @@
+SYNTHETIC TEST FIXTURE — NOT REAL TASKFLOW DATA
+Snapshot date: 2026-11-27
+Reporting window: 2026-11-21 through 2026-11-27 inclusive
+
+Purpose: Validate retrieval for the Product Health Monitor Support Analyst. Do not use as a real support or churn report.
+
+Support operations
+- Tickets created in window: 842.
+- Change versus previous seven-day window: +14%.
+- Priority 1 tickets still open at snapshot: 3.
+- Median first response: 2 hours 18 minutes.
+- First-response SLA met: 91.4%.
+- Largest ticket category: notification setup, 186 tickets (22.1% of the total, rounded).
+
+Synthetic enterprise risk watch
+- Northstar Labs: two unresolved integration tickets; renewal risk is marked medium in this fixture. Next review: 2026-12-02.
+- Cedar Peak Group: no open priority 1 tickets; monitor only. Next review: 2026-12-04.
+
+Guardrails
+- Account names above are fictional test labels. Do not present them as actual customers.
+- Do not identify or assess individual support agents.
+- The source does not state root cause for the ticket increase; do not invent one.

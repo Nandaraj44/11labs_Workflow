@@ -1,0 +1,30 @@
+SYNTHETIC HISTORICAL TEST SCENARIO — NOT REAL MARKETING DATA
+Snapshot date: 2026-04-14
+
+Purpose: Test the GTM & Marketing specialist. Campaigns, budgets, and targets below are fictional.
+
+Approved positioning
+- Approved short description: “A redesigned checkout experience with Perks loyalty benefits in the v3.0 mobile app.”
+- Say that features are planned for the v3.0 release; do not imply universal availability before app-store approval and rollout.
+- Do not make unverified speed, savings, or category-leadership claims.
+- Do not name competitors in public-facing messaging.
+
+Channel plan (planned)
+- In-app/email announcement: begins after app-store availability is confirmed; lifecycle message to eligible users.
+- Organic social: launch-day product walkthrough and FAQ, subject to final approval.
+- Public relations: briefing materials prepared; release timing depends on launch approval.
+- Sales/support enablement: FAQ and objection-handling guide distributed before staged rollout.
+
+Synthetic campaign budget
+- Total planned campaign budget: $250,000.
+- Paid social: $90,000.
+- Creator/content production: $60,000.
+- PR and launch events: $55,000.
+- Lifecycle/email and creative: $25,000.
+- Contingency: $20,000.
+- The amounts sum to $250,000. Do not volunteer this breakdown unless directly asked, as the agent prompt specifies.
+
+Targets and safeguards
+- Target: 100,000 eligible app installations in 30 days; this is a goal, not a forecast.
+- Target: 25,000 Perks enrollments in 30 days; this is a goal, not an achieved result.
+- All claims require product and legal review before publication.

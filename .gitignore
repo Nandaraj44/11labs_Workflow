@@ -1,0 +1,12 @@
+# Local secrets and test artifacts
+.env
+.env.*
+!.env.example
+*.wav
+*.mp3
+*.m4a
+recordings/
+transcripts/
+node_modules/
+.DS_Store
+Thumbs.db

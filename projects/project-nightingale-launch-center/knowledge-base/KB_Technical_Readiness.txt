@@ -1,0 +1,29 @@
+SYNTHETIC HISTORICAL TEST SCENARIO — NOT REAL ENGINEERING DATA
+Snapshot date: 2026-04-14
+
+Purpose: Test the Technical Readiness specialist. Every number and status below is fictional.
+
+Engineering and QA
+- Current sprint: 9 of 11.
+- Engineering completion estimate: 90%; this is a team estimate, not an independently audited measure.
+- Test cases executed: 847 of 1,400.
+- Severity-1 defects open: 2 (both checkout-related).
+- API p99 latency in pre-production load test: 310 ms.
+- Required go/no-go evidence: both severity-1 fixes merged, targeted regression tests passing, and release candidate smoke suite green.
+
+Staged rollout
+- Stage 1: 5% of eligible users, planned for 2026-04-15 at 10:00 UTC.
+- Stage 2: 25%, planned for 2026-04-16, only after at least 12 hours of healthy Stage 1 telemetry.
+- Stage 3: 100%, planned for 2026-04-18, only after launch review approval.
+- These are planned gates, not confirmation that rollout occurred.
+
+Automated rollback criteria
+- Roll back if crash-free sessions fall below 99.5% over a 15-minute window.
+- Roll back if checkout error rate exceeds 1.0% over a 15-minute window.
+- Roll back if API p99 latency exceeds 800 ms for 10 consecutive minutes.
+- The incident commander may pause expansion while investigating a threshold breach.
+
+Guardrails
+- Never identify individual engineers or judge their performance.
+- Do not state the release is technically ready while either severity-1 defect remains open.
+- Keep the snapshot date attached to every status answer.

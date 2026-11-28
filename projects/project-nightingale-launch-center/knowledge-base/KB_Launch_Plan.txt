@@ -1,0 +1,27 @@
+SYNTHETIC HISTORICAL TEST SCENARIO — NOT REAL PROJECT NIGHTINGALE DATA
+Snapshot date: 2026-04-14
+Planned launch date: 2026-04-15
+
+Purpose: Test the Project Nightingale Launch Center using a fictional pre-launch briefing. Do not use as a current status report.
+
+Program
+- Release: v3.0 mobile app with redesigned checkout and Perks loyalty program.
+- Overall status at the snapshot: AMBER — launch remains planned, subject to the go/no-go review.
+- Go/no-go decision meeting: 2026-04-14 at 17:00 UTC.
+- Next milestone: staged launch begins 2026-04-15 at 10:00 UTC if decision is GO.
+
+Goals and success measures
+- Primary 30-day goal: 100,000 eligible app installations (synthetic target).
+- Checkout completion target: at least 72% in the first 30 days.
+- Perks enrollment target: 25,000 enrollments in the first 30 days.
+- Success measures are targets, not achieved outcomes.
+
+Top risks at snapshot
+1. Two severity-1 checkout defects remain open. Technical owner must confirm fixes and regression evidence before go/no-go.
+2. App-store review timing is uncertain; the contingency is to shift the first rollout stage, not to claim availability before approval.
+3. If support contacts exceed the staffed capacity, use the incident escalation path and pause rollout expansion.
+
+Decision owners and boundaries
+- The release decision is made by the launch review group; no named individuals are included in this fixture.
+- This document does not confirm final approval, app-store listing approval, or actual launch completion.
+- Refer technical implementation questions to the Technical Readiness track; campaign questions to GTM & Marketing.

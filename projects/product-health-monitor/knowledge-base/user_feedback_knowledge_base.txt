@@ -1,0 +1,28 @@
+SYNTHETIC TEST FIXTURE — NOT REAL TASKFLOW DATA
+Snapshot date: 2026-11-27
+
+Purpose: Validate retrieval for the Product Health Monitor Feedback Analyst. Do not use as a real customer report.
+
+Survey summary
+- Survey responses in the snapshot: 240.
+- Promoters (score 9–10): 128.
+- Passives (score 7–8): 67.
+- Detractors (score 0–6): 45.
+- Net Promoter Score (NPS): 34.6, calculated as (128/240 - 45/240) x 100 and rounded to one decimal place.
+- Compared with the prior synthetic snapshot, NPS improved by 3.2 points; the prior value was 31.4.
+
+Recurring positive themes
+1. Teams value shared project views and cross-functional visibility.
+2. Users report that task ownership is easier to understand after the recent board update.
+
+Recurring friction themes
+1. Some users find notification controls difficult to configure.
+2. Several comments request clearer onboarding for reporting filters.
+
+Review excerpts (synthetic, anonymized)
+- “The shared board makes handoffs clearer, but I had to search for notification settings.”
+- “The new filters are useful. A short setup guide would help our team.”
+
+Guardrails
+- These are aggregate, synthetic examples. There are no identifiable respondents or real review links.
+- Do not infer causality from themes. Do not attribute comments to an individual customer.

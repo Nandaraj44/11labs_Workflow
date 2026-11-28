@@ -1,0 +1,21 @@
+SYNTHETIC TEST FIXTURE — NOT REAL TASKFLOW DATA
+Snapshot date: 2026-11-27
+
+Purpose: Validate retrieval for the Product Health Monitor Metrics Analyst. Do not use as a real company dashboard.
+
+Business snapshot
+- Paying customers: 9,764.
+- Annual recurring revenue (ARR): $14.88 million.
+- Monthly customer churn: 1.9%.
+
+Engagement and funnel
+- Daily active users (DAU): 4,210.
+- Monthly active users (MAU): 8,250.
+- DAU/MAU ratio: 51.0% (4,210 / 8,250, rounded to one decimal place).
+- Free-to-paid conversion: 4.8% for the stated synthetic reporting cohort; cohort dates are not specified in this fixture.
+- 28-day retention: 62%; cohort definition is not specified in this fixture.
+
+Guardrails
+- These figures are fictional. The customer and ARR figures mirror the source agent prompt only for demo consistency.
+- Do not compare metrics across periods unless a dated comparison is present in an attached source.
+- Do not infer a cause for any metric or make a forecast.
